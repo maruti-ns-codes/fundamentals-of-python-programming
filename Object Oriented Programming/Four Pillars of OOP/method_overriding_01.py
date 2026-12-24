@@ -13,3 +13,6 @@ tester = Tester()
 emp.work()
 dev.work()
 tester.work()
+
+#importent : Python does not support traditional method overloading like Java.
+#But we can achieve similar functionality using default arguments, *args, or other techniques.
