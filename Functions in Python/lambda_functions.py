@@ -1,5 +1,4 @@
 # A lambda function is a small anonymous function created using the lambda keyword.
-# Lambda Function
 # Lambda functions are useful for short functions that contain a single expression.
 
 addition = lambda a, b: a + b
