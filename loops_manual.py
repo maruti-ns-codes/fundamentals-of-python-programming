@@ -15,3 +15,15 @@
 
 for i in range(11):
     print("Hello",i)
+
+# start, stop, jump/step
+# stop will not print 
+for i in range(1,11,2):
+     print("Hello",i)
+
+# While Loop
+count = 1
+while(count <= 5):
+    print("Count",count)
+    count+=1
+    
