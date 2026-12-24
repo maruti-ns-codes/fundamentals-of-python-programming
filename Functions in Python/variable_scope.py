@@ -4,16 +4,10 @@
 
 # Global Variable
 name = "Maruti"
-
-
 def display():
     # Local Variable
     age = 25
-
     print("Name:", name)
     print("Age:", age)
-
-
 display()
-
 print("Global Name:", name)
