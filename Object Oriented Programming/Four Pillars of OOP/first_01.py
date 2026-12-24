@@ -1,4 +1,5 @@
 #Protecting patient contact information
+#Encapsulation in Python
 class PatientRecord:
     def __init__(self, phone):
         self.__phone = phone
