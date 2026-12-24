@@ -1,0 +1,9 @@
+#generate Random OTP Using Functions and Modules
+# Generate OTP Using Functions
+
+import random
+def generate_otp():
+    otp = random.randint(100000, 999999)
+    return otp
+
+print("Your OTP is:", generate_otp())
