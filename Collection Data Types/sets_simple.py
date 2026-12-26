@@ -13,7 +13,7 @@ varSet.discard("next")
 print(varSet)
 
 varSet.add(32)
-varSet.add(34) // Sets duplicate will not allow
+varSet.add(34) # Sets duplicate will not allow
 print(varSet)
 #varSet.discard(34)
 print(varSet)
