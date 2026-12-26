@@ -6,10 +6,10 @@ weekday = ("Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday
 workingDay = ("Monday","Tuesday","Wednesday","Thursday","Friday")
 print(weekday[0])
 print(weekday[-1])
+marks = (1,2,3,[10,20,30])
 #list Muable
-marks[6] = 100
-print(marks)
-marks[6] = "best"
+marks = (1,2,3,[10,20,30])
+marks[3][0] = 2
 print(marks)
 #tupple imutable
 #workingDay[5] = 'Friday'
